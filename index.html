@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>247 AI News — AI for Australian Business</title>
+  <meta name="description" content="The essential AI intelligence source for Australian SMEs. Real news. Real applications. This week's actions — delivered daily.">
+  <meta property="og:title" content="247 AI News — AI for Australian Business">
+  <meta property="og:description" content="The essential AI intelligence source for Australian SMEs. Real news. Real applications. This week's actions — delivered daily.">
+  <meta property="og:image" content="images/og-cover.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "247 AI News",
+    "description": "AI news and business intelligence for Australian SMEs",
+    "url": "https://247ai.news"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="247 AI News Home">
+        <svg width="180" height="32" viewBox="0 0 180 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Lightning bolt icon -->
+          <path d="M14 2L4 18h8l-2 12 14-16h-9l5-12H14z" fill="var(--color-primary)" stroke="none"/>
+          <!-- Text -->
+          <text x="30" y="23" font-family="'Clash Display', sans-serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="-0.3">247 AI News</text>
+        </svg>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#latest">Latest</a>
+        <a href="#categories">Topics</a>
+        <a href="about.html">About</a>
+        <a href="#newsletter">Newsletter</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-btn" aria-label="Search articles">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        </button>
+        <button data-theme-toggle aria-label="Switch to light mode" class="theme-toggle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="#newsletter" class="btn-primary">Subscribe Free</a>
+        <button class="mobile-menu-btn" aria-label="Open menu" id="mobileMenuBtn">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#latest">Latest</a>
+    <a href="#categories">Topics</a>
+    <a href="about.html">About</a>
+    <a href="#newsletter">Newsletter</a>
+  </div>
+
+  <!-- TICKER -->
+  <div class="news-ticker" aria-label="Breaking news">
+    <span class="ticker-label">LIVE</span>
+    <div class="ticker-track">
+      <div class="ticker-content" id="tickerContent">
+        <span>OpenAI launches GPT-5 with advanced reasoning for enterprise</span>
+        <span class="sep">·</span>
+        <span>Australian SMEs adopting AI at record pace — ABS 2025 data</span>
+        <span class="sep">·</span>
+        <span>Google Gemini 2.0 now available for Australian businesses</span>
+        <span class="sep">·</span>
+        <span>NSW government unveils $500M AI transformation fund for small business</span>
+        <span class="sep">·</span>
+        <span>Anthropic Claude 4 launches with agentic workflow capabilities</span>
+        <span class="sep">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-tag">
+        <span class="live-dot"></span>
+        AUSTRALIA'S AI BUSINESS INTELLIGENCE
+      </div>
+      <h1 class="hero-headline">
+        AI news that<br><em>moves your</em><br>business forward.
+      </h1>
+      <p class="hero-sub">Every morning, our agents monitor 200+ sources — from OpenAI to the ASX — and distill what actually matters for Australian businesses. No hype. Just signal.</p>
+      <div class="hero-actions">
+        <a href="#newsletter" class="btn-primary btn-large">Get the Daily Briefing</a>
+        <a href="#latest" class="btn-ghost btn-large">Read Today's News</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>200+</strong><span>Sources monitored daily</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>24/7</strong><span>Automated monitoring</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>AU Focus</strong><span>SME-relevant analysis</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-card hc-1">
+          <div class="hc-tag">JUST NOW</div>
+          <div class="hc-title">OpenAI Rolls Out Operator Agents to Australian Enterprise</div>
+          <div class="hc-meta">5 min read · AI Agents</div>
+        </div>
+        <div class="hero-card hc-2">
+          <div class="hc-tag">THIS WEEK</div>
+          <div class="hc-title">How 3 Melbourne SMEs Cut Admin Time 60% with AI</div>
+          <div class="hc-meta">8 min read · Case Study</div>
+        </div>
+        <div class="hero-card hc-3">
+          <div class="hc-tag">ANALYSIS</div>
+          <div class="hc-title">Australia's AI Compliance Landscape: What Changed in 2025</div>
+          <div class="hc-meta">6 min read · Compliance</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE STRIP -->
+  <div class="feature-strip">
+    <div class="feature-strip-inner">
+      <span>AI Agents</span>
+      <span class="dot">·</span>
+      <span>Machine Learning</span>
+      <span class="dot">·</span>
+      <span>Automation</span>
+      <span class="dot">·</span>
+      <span>LLMs</span>
+      <span class="dot">·</span>
+      <span>AI Compliance</span>
+      <span class="dot">·</span>
+      <span>Generative AI</span>
+      <span class="dot">·</span>
+      <span>SME Playbooks</span>
+      <span class="dot">·</span>
+      <span>Digital Transformation</span>
+    </div>
+  </div>
+
+  <!-- LATEST ARTICLES -->
+  <main id="latest">
+    <div class="section-container">
+      <div class="section-header">
+        <h2 class="section-title">Latest Intelligence</h2>
+        <div class="section-meta">Updated continuously · <span id="lastUpdate">just now</span></div>
+      </div>
+
+      <!-- Featured Article -->
+      <article class="article-featured" id="featured-article">
+        <div class="article-featured-img">
+          <img src="images/featured-placeholder.svg" alt="Featured article hero" loading="lazy" id="featuredImg">
+          <div class="article-badge">Featured</div>
+        </div>
+        <div class="article-featured-body">
+          <div class="article-meta-row">
+            <span class="article-category">AI Agents</span>
+            <span class="article-date">March 31, 2025</span>
+            <span class="article-read-time">7 min read</span>
+          </div>
+          <h2 class="article-title">OpenAI's Operator Agents: What Every Australian SME Needs to Know This Week</h2>
+          <p class="article-excerpt">OpenAI's newest agentic capability isn't just a product update — it's a workflow revolution. Here's what happened, why it matters for your business, and three actions you can take before Friday.</p>
+          <div class="article-structure-tags">
+            <span>What happened</span>
+            <span>Why it matters</span>
+            <span>Action steps</span>
+            <span>Compliance</span>
+          </div>
+          <a href="article.html" class="btn-read-more">Read Full Analysis →</a>
+          <div class="article-share-row">
+            <span>Share:</span>
+            <a href="#" class="share-link" aria-label="Share on X">𝕏</a>
+            <a href="#" class="share-link" aria-label="Share on Facebook">f</a>
+            <a href="#" class="share-link" aria-label="Share on LinkedIn">in</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Article Grid -->
+      <div class="article-grid" id="articleGrid">
+
+        <!-- Article Card 1 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article1.svg" alt="AI automation for accounting" loading="lazy">
+            <span class="article-card-category">Automation</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 31</span>
+              <span class="article-read-time">5 min</span>
+            </div>
+            <h3 class="article-card-title">Xero's AI Bookkeeper Just Replaced 40% of Manual Entry — Here's the Playbook</h3>
+            <p class="article-card-excerpt">Australian SMEs using Xero's new AI module are reporting dramatic time savings. We break down the exact steps to activate it today.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+        <!-- Article Card 2 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article2.svg" alt="Google Gemini enterprise" loading="lazy">
+            <span class="article-card-category">LLMs</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 30</span>
+              <span class="article-read-time">6 min</span>
+            </div>
+            <h3 class="article-card-title">Google Gemini 2.0 Flash: The SME-Friendly AI That's Faster and Cheaper Than GPT-4</h3>
+            <p class="article-card-excerpt">Benchmarks show Gemini 2.0 Flash outperforming GPT-4o at a fraction of the cost. For budget-conscious Australian SMEs, this is the model to watch.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+        <!-- Article Card 3 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article3.svg" alt="AI compliance Australia" loading="lazy">
+            <span class="article-card-category">Compliance</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 29</span>
+              <span class="article-read-time">8 min</span>
+            </div>
+            <h3 class="article-card-title">Australia's AI Guardrails Bill: What SMEs Must Do Before the July Deadline</h3>
+            <p class="article-card-excerpt">The proposed AI regulation has teeth. We've reviewed the 200-page draft so you don't have to — here's the 5-step compliance checklist for small business.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+        <!-- Article Card 4 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article4.svg" alt="AI customer service" loading="lazy">
+            <span class="article-card-category">Customer AI</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 28</span>
+              <span class="article-read-time">4 min</span>
+            </div>
+            <h3 class="article-card-title">How a Brisbane Retailer Used Claude to Handle 80% of Customer Queries — Overnight</h3>
+            <p class="article-card-excerpt">A real case study. Real numbers. Exact prompts included. This is the implementation guide for AI customer service that actually works for small teams.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+        <!-- Article Card 5 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article5.svg" alt="AI hiring tools" loading="lazy">
+            <span class="article-card-category">HR & Talent</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 27</span>
+              <span class="article-read-time">5 min</span>
+            </div>
+            <h3 class="article-card-title">LinkedIn's New AI Recruiter: Can Australian SMEs Now Compete for Talent Like Big Corps?</h3>
+            <p class="article-card-excerpt">LinkedIn launched an AI-powered talent intelligence suite. For the first time, SMEs get enterprise-grade hiring tools. Here's what it costs and how to use it.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+        <!-- Article Card 6 -->
+        <article class="article-card">
+          <div class="article-card-img">
+            <img src="images/article6.svg" alt="AI marketing tools" loading="lazy">
+            <span class="article-card-category">Marketing AI</span>
+          </div>
+          <div class="article-card-body">
+            <div class="article-meta-row">
+              <span class="article-date">Mar 26</span>
+              <span class="article-read-time">6 min</span>
+            </div>
+            <h3 class="article-card-title">Canva's AI Studio vs Adobe Firefly: The SME Marketer's Honest Comparison</h3>
+            <p class="article-card-excerpt">Both promise to replace your designer. We ran 50 real marketing briefs through each and scored them on quality, speed, and SME suitability. The results surprised us.</p>
+            <a href="article.html" class="article-card-link">Read Analysis →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="load-more-row">
+        <button class="btn-ghost" id="loadMoreBtn">Load More Articles</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section" id="categories">
+    <div class="section-container">
+      <h2 class="section-title">Browse by Topic</h2>
+      <div class="categories-grid">
+        <a href="#" class="category-card cat-agents">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/><path d="M18 8h2M4 8h2M12 2v2"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>AI Agents</h3>
+            <p>Autonomous tools that work 24/7 for your business</p>
+          </div>
+          <span class="cat-count">24 articles</span>
+        </a>
+        <a href="#" class="category-card cat-automation">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 17.5h3M17.5 14v7"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>Automation</h3>
+            <p>Workflow automation that saves hours every week</p>
+          </div>
+          <span class="cat-count">31 articles</span>
+        </a>
+        <a href="#" class="category-card cat-llm">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>LLMs & Chatbots</h3>
+            <p>GPT, Gemini, Claude — what they can do for you</p>
+          </div>
+          <span class="cat-count">18 articles</span>
+        </a>
+        <a href="#" class="category-card cat-compliance">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>AI Compliance</h3>
+            <p>Australian regulations, privacy law, and AI governance</p>
+          </div>
+          <span class="cat-count">12 articles</span>
+        </a>
+        <a href="#" class="category-card cat-casestudy">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>SME Case Studies</h3>
+            <p>Real Australian businesses, real AI results</p>
+          </div>
+          <span class="cat-count">9 articles</span>
+        </a>
+        <a href="#" class="category-card cat-tools">
+          <div class="cat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="cat-body">
+            <h3>Tools & Reviews</h3>
+            <p>Honest assessments of AI tools for SMEs</p>
+          </div>
+          <span class="cat-count">27 articles</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section" id="newsletter">
+    <div class="newsletter-inner">
+      <div class="newsletter-badge">FREE DAILY BRIEFING</div>
+      <h2 class="newsletter-headline">AI news built for<br>Australian business owners.</h2>
+      <p class="newsletter-sub">Every weekday morning: 3 AI stories that matter, what to do about them, and what to watch. No fluff. 5 minute read. 12,000+ subscribers.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="your@email.com" required aria-label="Email address">
+        <button type="submit" class="btn-primary">Subscribe Free</button>
+      </form>
+      <p class="newsletter-fine">No spam. Unsubscribe any time. Australian Privacy Act compliant.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="section-container about-strip-inner">
+      <div class="about-text">
+        <h2>Built by AI. Curated for humans.</h2>
+        <p>247 AI News uses a proprietary automated intelligence system to monitor 200+ global and Australian AI sources around the clock. Every article is structured for business owners — not researchers. We answer the four questions that matter: what happened, why it matters, who should care, and what to do this week.</p>
+        <a href="about.html" class="btn-ghost">About 247 AI News →</a>
+      </div>
+      <div class="about-process">
+        <div class="process-step">
+          <div class="step-num">01</div>
+          <div class="step-text"><strong>Monitor</strong> — 200+ sources scanned every 30 minutes</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">02</div>
+          <div class="step-text"><strong>Analyse</strong> — AI agents extract SME-relevant signal</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">03</div>
+          <div class="step-text"><strong>Write</strong> — Full blog post generated with sources and images</div>
+        </div>
+        <div class="process-step">
+          <div class="step-num">04</div>
+          <div class="step-text"><strong>Publish</strong> — Website + Instagram + Facebook + X updated instantly</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo" aria-label="247 AI News Home">
+          <svg width="180" height="28" viewBox="0 0 180 32" fill="none">
+            <path d="M14 2L4 18h8l-2 12 14-16h-9l5-12H14z" fill="var(--color-primary)"/>
+            <text x="30" y="23" font-family="'Clash Display', sans-serif" font-size="16" font-weight="600" fill="currentColor" letter-spacing="-0.3">247 AI News</text>
+          </svg>
+        </a>
+        <p>AI intelligence for Australian business. Published 24/7 by automated agents.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Follow on X">𝕏</a>
+          <a href="#" aria-label="Follow on Instagram">IG</a>
+          <a href="#" aria-label="Follow on Facebook">FB</a>
+          <a href="#" aria-label="Follow on LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Topics</h4>
+          <a href="#">AI Agents</a>
+          <a href="#">Automation</a>
+          <a href="#">LLMs</a>
+          <a href="#">Compliance</a>
+          <a href="#">Case Studies</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About</a>
+          <a href="#">Advertise</a>
+          <a href="#">Contact</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">SME AI Toolkit</a>
+          <a href="#">Compliance Guide</a>
+          <a href="#">AI Glossary</a>
+          <a href="#">Newsletter Archive</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 247 AI News. All rights reserved.</span>
+      <span>Australian Business News · Automated Intelligence · AEST</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
